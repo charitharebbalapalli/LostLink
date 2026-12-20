@@ -1,0 +1,265 @@
+
+/* ==========================================
+   LOSTLINK - VOICE FORM FILLER
+========================================== */
+
+.voice-form-filler {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 28px;
+  background: linear-gradient(135deg, #ffffff, #f7f2ff);
+  border: 1px solid #e1d3f7;
+  border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(86, 54, 155, 0.12);
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+/* Header */
+
+.voice-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.voice-icon {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #8055cf, #6039a5);
+  color: white;
+  font-size: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 13px rgba(96, 57, 165, 0.2);
+}
+
+.voice-header h3 {
+  color: #56369b;
+  font-size: 21px;
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.voice-header p {
+  color: #777;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Language Selection */
+
+.voice-language-section {
+  margin-bottom: 23px;
+}
+
+.voice-form-filler label {
+  display: block;
+  margin-bottom: 9px;
+  color: #49317b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.voice-form-filler select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d9c9f1;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #45336b;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.voice-form-filler select:focus {
+  border-color: #8055cf;
+  box-shadow: 0 0 0 3px rgba(128, 85, 207, 0.12);
+}
+
+.voice-form-filler select:disabled {
+  background: #f2edf9;
+  cursor: not-allowed;
+}
+
+/* Progress */
+
+.voice-progress {
+  margin-bottom: 22px;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #614b89;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.progress-heading strong {
+  color: #7048b5;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #e9def8;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #a17be5, #7048b5);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* Status */
+
+.voice-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  margin: 15px 0;
+  background: #eee7fa;
+  border: 1px solid #e0d2f5;
+  border-left: 4px solid #8055cf;
+  border-radius: 12px;
+}
+
+.status-icon {
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.voice-status p {
+  margin: 0;
+  color: #56369b;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.retry-info {
+  color: #a66b25;
+  background: #fff5e8;
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+/* Buttons */
+
+.voice-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.voice-form-filler button {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: inherit;
+}
+
+/* Start Button */
+
+.voice-form-filler .start-voice-btn {
+  color: #ffffff;
+  background: linear-gradient(135deg, #875bd2, #6039a5);
+  box-shadow: 0 5px 14px rgba(96, 57, 165, 0.2);
+}
+
+.voice-form-filler .start-voice-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #7548c3, #4e2c91);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(96, 57, 165, 0.28);
+}
+
+/* Retry Button */
+
+.voice-form-filler .retry-voice-btn {
+  color: #60409c;
+  background: #e9ddff;
+  border: 1px solid #d4c1f5;
+}
+
+.voice-form-filler .retry-voice-btn:hover:not(:disabled) {
+  background: #dac8fa;
+  transform: translateY(-2px);
+}
+
+/* Stop Button */
+
+.voice-form-filler .stop-voice-btn {
+  color: #c03950;
+  background: #fff0f0;
+  border: 1px solid #f2c5ca;
+}
+
+.voice-form-filler .stop-voice-btn:hover:not(:disabled) {
+  background: #ffdddd;
+  transform: translateY(-2px);
+}
+
+/* Disabled Buttons */
+
+.voice-form-filler button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Note */
+
+.voice-note {
+  margin: 18px 0 0;
+  color: #888;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .voice-form-filler {
+    padding: 19px;
+    border-radius: 16px;
+  }
+
+  .voice-header h3 {
+    font-size: 18px;
+  }
+
+  .voice-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+
+  .voice-form-filler button {
+    font-size: 13px;
+  }
+}

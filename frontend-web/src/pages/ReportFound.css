@@ -1,0 +1,131 @@
+
+/* Report Found - Light Purple Theme */
+
+.report-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f8f5ff;
+}
+
+.report-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.report-header h1 {
+  color: #6842a5;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.report-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+.report-form {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(100, 65, 160, 0.10);
+}
+
+.report-form h2 {
+  color: #7046ad;
+  font-size: 21px;
+  margin: 25px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e8ddf7;
+}
+
+.report-form label {
+  display: block;
+  margin: 15px 0 7px;
+  color: #40364d;
+  font-weight: 600;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9cbed;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+  border-color: #9568d1;
+  box-shadow: 0 0 0 2px rgba(149, 104, 209, 0.12);
+}
+
+.report-form textarea {
+  resize: vertical;
+}
+
+.report-form input[type="file"] {
+  background: #faf7ff;
+}
+
+.report-form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #8054bd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.report-form button:hover {
+  background: #68409f;
+}
+
+.report-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.image-preview {
+  margin-top: 15px;
+}
+
+.image-preview img {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.form-message {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f1eaff;
+  color: #6842a5;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .report-container {
+    padding: 25px 12px;
+  }
+
+  .report-form {
+    padding: 20px;
+  }
+
+  .report-header h1 {
+    font-size: 24px;
+  }
+}

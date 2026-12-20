@@ -1,0 +1,73 @@
+
+.voice-assistant {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 1000;
+}
+
+.voice-panel {
+  width: 280px;
+  padding: 20px;
+  background: white;
+  border: 2px solid #6c4ab6;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.voice-panel h3 {
+  color: #56369b;
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.voice-panel label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.voice-panel select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+.voice-panel p {
+  min-height: 45px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.voice-panel button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 9px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.voice-button {
+  background: #6c4ab6;
+  color: white;
+}
+
+.voice-read-button {
+  background: #e9e1f8;
+  color: #402477;
+}
+
+.voice-stop-button {
+  background: #eeeeee;
+  color: #333;
+}
+
+.voice-panel button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,158 @@
+
+/* ==============================
+   LOSTLINK - LOGIN PAGE
+============================== */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background-color: #f1ebfa;
+}
+
+/* Login Card */
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  border: 1px solid #e5dcf3;
+  box-shadow: 0 5px 20px rgba(70, 45, 110, 0.09);
+}
+
+/* Headings */
+
+.login-card h1 {
+  text-align: center;
+  color: #65449a;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #9385a7;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.login-card h2 {
+  color: #39265c;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.login-description {
+  color: #81778e;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+/* Form */
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  color: #493665;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px 14px;
+  margin-bottom: 22px;
+  border: 1px solid #d9cce9;
+  border-radius: 7px;
+  outline: none;
+  background-color: #fdfcff;
+  color: #302642;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #9875c5;
+  box-shadow: 0 0 0 3px rgba(152, 117, 197, 0.12);
+}
+
+.login-card input::placeholder {
+  color: #aaa0b7;
+}
+
+/* Error */
+
+.login-error {
+  color: #c0392b;
+  background-color: #fff0ee;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Login Button */
+
+.login-card button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 5px;
+  background-color: #7955ad;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-card button:hover {
+  background-color: #62418f;
+}
+
+.login-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Register Link */
+
+.login-register {
+  text-align: center;
+  color: #81778e;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.login-register a {
+  color: #7955ad;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-register a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  .login-card {
+    padding: 30px 22px;
+  }
+
+  .login-card h1 {
+    font-size: 28px;
+  }
+}

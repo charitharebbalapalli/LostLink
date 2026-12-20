@@ -1,0 +1,662 @@
+
+/* Browse page */
+.browse-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 0 45px;
+}
+
+.browse-page > h1 {
+  color: #33245f;
+  margin-bottom: 10px;
+}
+
+.browse-page > p {
+  color: #777184;
+  margin-bottom: 25px;
+}
+
+/* Search and location section */
+.browse-page .form-card {
+  width: 100%;
+  margin: 20px 0 35px;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+/* Items grid */
+.browse-page .items-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  margin-top: 22px;
+  align-items: stretch;
+}
+
+/* Individual item card */
+.browse-page .item-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #eeeaf5;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(40, 30, 80, 0.08);
+  padding-bottom: 20px;
+}
+
+/* Images */
+.browse-page .item-image,
+.browse-page .no-image {
+  display: flex;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  align-items: center;
+  justify-content: center;
+  background: #f0edf6;
+  color: #817792;
+}
+
+/* LOST / FOUND caption */
+.browse-page .lost-badge,
+.browse-page .found-badge {
+  display: block;
+  width: fit-content;
+  margin: 15px 18px 10px;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.browse-page .lost-badge {
+  background: #fff0ed;
+  color: #c04b3c;
+}
+
+.browse-page .found-badge {
+  background: #e9f8ef;
+  color: #27834b;
+}
+
+/* Item details */
+.browse-page .item-card h2,
+.browse-page .item-card p {
+  margin-left: 18px;
+  margin-right: 18px;
+}
+
+.browse-page .item-card h2 {
+  color: #33245f;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.browse-page .item-card p {
+  color: #6e6879;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+/* No matching results */
+.browse-page .empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Responsive layout */
+@media (max-width: 950px) {
+  .browse-page .items-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .browse-page .items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .browse-page .form-card {
+    padding: 18px;
+  }
+}
+
+/* =================================
+   AI MATCHING BUTTON
+================================= */
+
+.ai-match-button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8b5cf6, #a855f7);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ai-match-button:hover {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(139, 92, 246, 0.25);
+}
+
+.ai-match-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.ai-spin {
+  animation: aiSpin 1s linear infinite;
+}
+
+@keyframes aiSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =================================
+   AI RESULTS CONTAINER
+================================= */
+
+.ai-results {
+  margin-top: 18px;
+  padding: 15px;
+  background: #faf7ff;
+  border: 1px solid #e5d5ff;
+  border-radius: 13px;
+}
+
+.ai-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ai-results-header h3 {
+  color: #7135bd;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ai-results-header p {
+  color: #777;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.ai-close-button {
+  border: none;
+  background: #eee5ff;
+  color: #7135bd;
+  border-radius: 7px;
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+}
+
+.ai-close-button:hover {
+  background: #dfccff;
+}
+
+/* =================================
+   INDIVIDUAL MATCH CARD
+================================= */
+
+.ai-match-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: white;
+  padding: 12px;
+  border: 1px solid #eadfff;
+  border-radius: 11px;
+  margin-top: 12px;
+}
+
+.ai-match-image,
+.ai-no-image {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.ai-no-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0eaff;
+  color: #9565cf;
+}
+
+.ai-match-details h4 {
+  font-size: 16px;
+  color: #36204e;
+  margin: 10px 0;
+}
+
+.ai-match-details p {
+  font-size: 13px;
+  color: #666;
+  margin: 7px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* =================================
+   AI SIMILARITY SCORE
+================================= */
+
+.ai-score {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 13px;
+  color: #673ab7;
+  font-size: 13px;
+}
+
+.ai-score strong {
+  font-size: 17px;
+  color: #6d28d9;
+}
+
+.ai-score-bar {
+  width: 100%;
+  height: 8px;
+  margin-top: 7px;
+  background: #e9ddff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.ai-score-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #a78bfa, #7c3aed);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+/* =================================
+   EMPTY AND ERROR STATES
+================================= */
+
+.ai-empty {
+  text-align: center;
+  padding: 20px 10px;
+  color: #8060aa;
+}
+
+.ai-empty h4 {
+  margin: 10px 0;
+  color: #673ab7;
+}
+
+.ai-empty p {
+  font-size: 13px;
+  color: #777;
+}
+
+.ai-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px;
+  background: #fff0f0;
+  color: #c62828;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.reported-heading {
+  margin-top: 25px;
+}
+
+/* ================================
+   AI POTENTIAL MATCHES
+================================ */
+
+.ai-match-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9b72d5, #7950b8);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: 0.3s ease;
+}
+
+.ai-match-button:hover {
+  background: linear-gradient(135deg, #8055bd, #663da5);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(121, 80, 184, 0.25);
+}
+
+.ai-match-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.ai-spinner {
+  animation: ai-spin 1s linear infinite;
+}
+
+@keyframes ai-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ai-results {
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f8f3ff;
+  border: 1px solid #e2d3f8;
+}
+
+.ai-results > h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7043a7;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.ai-match-card {
+  background: white;
+  border: 1px solid #e7dcf5;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.ai-match-card:last-child {
+  margin-bottom: 0;
+}
+
+.ai-match-image {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.ai-no-image {
+  height: 90px;
+  background: #eee5f8;
+  color: #8063a4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.ai-match-card h4 {
+  color: #513477;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.ai-match-card p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 7px 0;
+}
+
+.similarity-score {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: #eee4fb;
+  color: #7043a7;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.similarity-score strong {
+  color: #61339c;
+  font-size: 15px;
+}
+
+.no-ai-matches {
+  padding: 15px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  color: #755a91;
+}
+
+.no-ai-matches small {
+  display: block;
+  margin-top: 6px;
+}
+
+.ai-error {
+  color: #c0394b;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Contact Owner Button */
+.contact-owner-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9575cd, #7e57c2);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-owner-button:hover {
+  background: linear-gradient(135deg, #7e57c2, #673ab7);
+  transform: translateY(-2px);
+}
+
+.contact-owner-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Owner Details */
+.owner-contact-box {
+  margin-top: 14px;
+  padding: 15px;
+  border: 1px solid #d8c8f3;
+  border-radius: 12px;
+  background: #f7f2ff;
+}
+
+.owner-contact-box h4 {
+  color: #6842a5;
+  margin: 0 0 12px;
+}
+
+.owner-contact-box p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0;
+  font-size: 13px;
+  color: #44365b;
+  overflow-wrap: anywhere;
+}
+
+.owner-contact-box a {
+  color: #7045b5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.owner-contact-box a:hover {
+  text-decoration: underline;
+}
+
+.contact-error {
+  color: #c62828;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.ai-spinner {
+  animation: contactSpin 1s linear infinite;
+}
+
+@keyframes contactSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Ownership Claim Section */
+
+.claim-ownership-section {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e0f5;
+}
+
+.claim-owner-button,
+.submit-claim-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #7252b5;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s ease;
+}
+
+.claim-owner-button:hover,
+.submit-claim-button:hover {
+  background: #583b96;
+}
+
+.claim-owner-button:disabled,
+.submit-claim-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.claim-form {
+  margin-top: 15px;
+  padding: 16px;
+  border: 1px solid #dcd1f3;
+  border-radius: 12px;
+  background: #faf8ff;
+}
+
+.claim-form h3 {
+  color: #583b96;
+  margin-bottom: 8px;
+}
+
+.claim-form p {
+  font-size: 14px;
+  color: #666;
+}
+
+.claim-question {
+  margin-top: 15px;
+}
+
+.claim-form label {
+  display: block;
+  margin: 12px 0 7px;
+  font-weight: 600;
+  color: #40345b;
+}
+
+.claim-form input,
+.claim-form textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d5cce8;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.claim-form input:focus,
+.claim-form textarea:focus {
+  border-color: #7252b5;
+}
+
+.submit-claim-button {
+  margin-top: 18px;
+}
+
+.claim-error {
+  margin-top: 10px;
+  color: #c62828;
+  font-size: 13px;
+}
+
+.claim-success {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 9px;
+  background: #edf8ef;
+  border: 1px solid #b8dfbd;
+  color: #245c2c;
+}
+
+.claim-success p {
+  margin: 7px 0;
+  font-size: 14px;
+}

@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../../ai-module"
+		},
+		{
+			"path": "../../../backend"
+		},
+		{
+			"path": "../../../database"
+		},
+		{
+			"path": "../../../docs"
+		},
+		{
+			"path": "../.."
+		}
+	]
+}
